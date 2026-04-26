@@ -1,0 +1,6 @@
+{
+  "name": "PokeMaster Dex",
+  "description": "A modern Pokedex with team building, favorites, and advanced filtering powered by PokeAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
